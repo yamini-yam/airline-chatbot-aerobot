@@ -1,0 +1,254 @@
+[
+  {
+    "timestamp": 1761155600.8682392,
+    "message": "can you book a flight from chennai to delhi on 30th octomber 2025 at 9am",
+    "intent": "Flights Info",
+    "response_time": 9.069243431091309
+  },
+  {
+    "timestamp": 1761155600.8692431,
+    "message": "can you book a flight from chennai to delhi on 30th octomber 2025 at 9am",
+    "intent": "Flights Info",
+    "response_time": 9.118688583374023
+  },
+  {
+    "timestamp": 1761155626.1351461,
+    "message": "yes",
+    "intent": "Discounts",
+    "response_time": 6.1021974086761475
+  },
+  {
+    "timestamp": 1761155626.136719,
+    "message": "yes",
+    "intent": "Discounts",
+    "response_time": 6.135958433151245
+  },
+  {
+    "timestamp": 1761155640.875866,
+    "message": "yes",
+    "intent": "Discounts",
+    "response_time": 5.954156875610352
+  },
+  {
+    "timestamp": 1761155640.876861,
+    "message": "yes",
+    "intent": "Discounts",
+    "response_time": 5.985385417938232
+  },
+  {
+    "timestamp": 1761155662.047329,
+    "message": "okay thank you",
+    "intent": "Discounts",
+    "response_time": 5.001262187957764
+  },
+  {
+    "timestamp": 1761155662.049329,
+    "message": "okay thank you",
+    "intent": "Discounts",
+    "response_time": 5.071099758148193
+  },
+  {
+    "timestamp": 1761155684.54469,
+    "message": "are pets allowed?",
+    "intent": "Pet Travel",
+    "response_time": 5.996045827865601
+  },
+  {
+    "timestamp": 1761155684.5467136,
+    "message": "are pets allowed?",
+    "intent": "Pet Travel",
+    "response_time": 6.029943943023682
+  },
+  {
+    "timestamp": 1761155714.2749164,
+    "message": "upon canceling will i be given full refund?",
+    "intent": "Cancellation Policy",
+    "response_time": 6.95770263671875
+  },
+  {
+    "timestamp": 1761155714.2769477,
+    "message": "upon canceling will i be given full refund?",
+    "intent": "Cancellation Policy",
+    "response_time": 7.006102561950684
+  },
+  {
+    "timestamp": 1761155747.7204452,
+    "message": "i like to cancle the booked flight",
+    "intent": "Cancel Trip",
+    "response_time": 6.414272308349609
+  },
+  {
+    "timestamp": 1761155747.7214622,
+    "message": "i like to cancle the booked flight",
+    "intent": "Cancel Trip",
+    "response_time": 6.477968454360962
+  },
+  {
+    "timestamp": 1761155766.599691,
+    "message": "please verify and cancle the flight",
+    "intent": "Flight Status",
+    "response_time": 0.03291797637939453
+  },
+  {
+    "timestamp": 1761155766.6008084,
+    "message": "please verify and cancle the flight",
+    "intent": "Flight Status",
+    "response_time": 0.09386181831359863
+  },
+  {
+    "timestamp": 1761155808.171708,
+    "message": "have you cancled the flight?",
+    "intent": "Damaged Bag",
+    "response_time": 6.225038766860962
+  },
+  {
+    "timestamp": 1761155808.174295,
+    "message": "have you cancled the flight?",
+    "intent": "Damaged Bag",
+    "response_time": 6.261297225952148
+  },
+  {
+    "timestamp": 1761155825.3658717,
+    "message": "thank you",
+    "intent": "Flights Info",
+    "response_time": 6.0590760707855225
+  },
+  {
+    "timestamp": 1761155825.3689783,
+    "message": "thank you",
+    "intent": "Flights Info",
+    "response_time": 6.101730108261108
+  },
+  {
+    "timestamp": 1761158831.8068805,
+    "message": "can you book a flight from Delhi to Chennai ?",
+    "intent": "Flights Info",
+    "response_time": 9.730952978134155
+  },
+  {
+    "timestamp": 1761158831.8088963,
+    "message": "can you book a flight from Delhi to Chennai ?",
+    "intent": "Flights Info",
+    "response_time": 9.775739669799805
+  },
+  {
+    "timestamp": 1761158871.4118538,
+    "message": "1st November, 2025 and 2 two tickets, named Akshara and yamini",
+    "intent": "Seat Availability",
+    "response_time": 0.0675501823425293
+  },
+  {
+    "timestamp": 1761158883.812402,
+    "message": "12A, 12B",
+    "intent": "Flights Info",
+    "response_time": 3.208148241043091
+  },
+  {
+    "timestamp": 1761158883.816401,
+    "message": "12A, 12B",
+    "intent": "Flights Info",
+    "response_time": 3.286231756210327
+  },
+  {
+    "timestamp": 1761158927.1651099,
+    "message": "1st November, 2025 10 am",
+    "intent": "Change Flight",
+    "response_time": 3.1545028686523438
+  },
+  {
+    "timestamp": 1761158927.1671278,
+    "message": "1st November, 2025 10 am",
+    "intent": "Change Flight",
+    "response_time": 3.195946216583252
+  },
+  {
+    "timestamp": 1761158943.4166217,
+    "message": "yes proceed",
+    "intent": "Cancel Trip",
+    "response_time": 2.3332626819610596
+  },
+  {
+    "timestamp": 1761158943.418919,
+    "message": "yes proceed",
+    "intent": "Cancel Trip",
+    "response_time": 2.3685925006866455
+  },
+  {
+    "timestamp": 1761159067.7044787,
+    "message": "what is current policy for refund ?",
+    "intent": "Cancellation Policy",
+    "response_time": 3.31569242477417
+  },
+  {
+    "timestamp": 1761159067.7065942,
+    "message": "what is current policy for refund ?",
+    "intent": "Cancellation Policy",
+    "response_time": 3.341682195663452
+  },
+  {
+    "timestamp": 1761159091.1956253,
+    "message": "okay",
+    "intent": "Discounts",
+    "response_time": 3.5957329273223877
+  },
+  {
+    "timestamp": 1761159091.1976228,
+    "message": "okay",
+    "intent": "Discounts",
+    "response_time": 3.634795665740967
+  },
+  {
+    "timestamp": 1761159244.0341587,
+    "message": "can you book a flight from mumbai to Chennai ?",
+    "intent": "Flights Info",
+    "response_time": 3.0023725032806396
+  },
+  {
+    "timestamp": 1761159244.0362616,
+    "message": "can you book a flight from mumbai to Chennai ?",
+    "intent": "Flights Info",
+    "response_time": 3.035557508468628
+  },
+  {
+    "timestamp": 1761159259.5132294,
+    "message": "business class",
+    "intent": "Seat Availability",
+    "response_time": 0.02281641960144043
+  },
+  {
+    "timestamp": 1761159273.0293224,
+    "message": "12A, 12B",
+    "intent": "Flights Info",
+    "response_time": 3.175095796585083
+  },
+  {
+    "timestamp": 1761159273.0313532,
+    "message": "12A, 12B",
+    "intent": "Flights Info",
+    "response_time": 3.201155662536621
+  },
+  {
+    "timestamp": 1761159295.3401053,
+    "message": "Book it on AirIndia",
+    "intent": "Flights Info",
+    "response_time": 2.997281789779663
+  },
+  {
+    "timestamp": 1761159295.3434327,
+    "message": "Book it on AirIndia",
+    "intent": "Flights Info",
+    "response_time": 3.0502734184265137
+  },
+  {
+    "timestamp": 1761159326.113091,
+    "message": "when (on which date?) and on who's name?)",
+    "intent": "Flight Status",
+    "response_time": 0.035071611404418945
+  },
+  {
+    "timestamp": 1761159326.1161106,
+    "message": "when (on which date?) and on who's name?)",
+    "intent": "Flight Status",
+    "response_time": 0.08359837532043457
+  }
+]
